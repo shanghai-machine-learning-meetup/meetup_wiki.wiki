@@ -1,5 +1,14 @@
 # Welcome to the Shanghai Machine Learning meetup wiki!
 
+# Meetup Page
+
+We meet regularly every 2 weeks in Shanghai. Come and say hi!
+https://www.meetup.com/Shanghai-Machine-Learning-Meetup/
+
 ## Table of contents
 
 * [Datasets](Our-datasets)
+
+* [Meetup planning related ideas and methods](Meetup-planning-related-ideas-and-methods)
+
+* [Scrum process improvement method](Scrum-process-improvement-method)
