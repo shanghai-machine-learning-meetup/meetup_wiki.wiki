@@ -25,7 +25,7 @@
   Example of floyd_requirements.txt content:
   	keras==1.2.2
 	bcolz
-
+	
 
 * How do I restart when I stop ?
   You can't, you have to run everytime.
@@ -34,3 +34,17 @@
 * Do I have to download data every time ?
   For big data sets, you can save them on Floydhub server.
   See Documentation : http://docs.floydhub.com/home/using_datasets/
+
+* Here a summary of the steps:
+floyd data init <path to the data you want to upload>
+floyd data upload
+
+floyd data status #lists all the data you updated, find your data and get its id
+
+#then restart your floyd service
+floyd run <your options> --data <your data id>
+
+example: 
+floyd run --mode jupyter --env tensorflow-1.2:py2 --data KXtFZ7eqrBFK5efRt5VPf2
+
+you will then find the data in the /input directory of your floyd server
