@@ -5,7 +5,7 @@
 We meet regularly every 2 weeks in Shanghai. Come and say hi!
 https://www.meetup.com/Shanghai-Machine-Learning-Meetup/
 
-## Table of contents
+## Links to other resources
 
 - [Datasets](Our-datasets)
 - [Meetup planning related ideas and methods](Meetup-planning-related-ideas-and-methods)
@@ -14,3 +14,4 @@ https://www.meetup.com/Shanghai-Machine-Learning-Meetup/
 Sundays
 - [Scientific papers - useful links](Scientific-papers)
 - [Floyd Hub FAQ](Floyd-Hub-FAQ)
+- [Old meetup repository](https://github.com/bartgras/Practical-Machine-Learning-meetup)
